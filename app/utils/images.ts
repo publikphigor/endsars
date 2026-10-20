@@ -9,4 +9,5 @@ export const imageSizes: Record<string, [number, number]> = {
   '/images/japa.webp': [2000, 1080],
   '/images/violence.webp': [2000, 1196],
   '/images/vote.webp': [2000, 800],
+  '/images/vigil.webp': [2000, 692],
 }

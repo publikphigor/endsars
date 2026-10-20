@@ -19,10 +19,43 @@ const stats = [
     url: 'https://www.worldbank.org/en/country/nigeria/overview',
   },
 ]
+
+// Rendered at build time, then checked again in the browser so the tribute leaves on its own
+const showMemorial = useState('memorial', () => isMemorialTime())
+const yearsSince = yearsSinceLekki()
+onMounted(() => {
+  showMemorial.value = isMemorialTime()
+})
 </script>
 
 <template>
   <section id="hero" class="relative bg-white px-4 sm:px-6 lg:px-12 2xl:px-20 pt-28 pb-20 md:pt-36 md:pb-28">
+    <div
+      v-if="showMemorial"
+      class="page-container-inner grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center mb-20 md:mb-28"
+      aria-labelledby="memorial-title"
+    >
+      <div>
+        <h2 id="memorial-title" class="text-3xl md:text-5xl font-bold text-black leading-[1.1]">
+          {{ yearsSince }} years since <span class="text-green">Lekki</span>
+        </h2>
+        <p class="mt-5 text-lg text-black-text/70 max-w-xl leading-relaxed">
+          On the night of 20 October 2020, soldiers opened fire on unarmed young Nigerians at the Lekki
+          toll gate in Lagos. The Lagos judicial panel listed nine people dead and four missing.
+          <UiCitation source="TheCable, Lagos panel lists 48 victims" url="https://www.thecable.ng/full-list-nine-dead-four-missing-lagos-endsars-panel-lists-48-victims-of-lekki-shooting" />
+          By October 2025, no soldier or police officer had been charged.
+          <UiCitation source="Al Jazeera, October 2025" url="https://www.aljazeera.com/features/2025/10/20/nigerias-victims-of-endsars-protest-violence-await-justice-five-years-on" />
+          Today we light a candle for them and for the families still waiting for justice.
+        </p>
+      </div>
+
+      <UiIllustration
+        src="/images/vigil.webp"
+        alt="Linocut illustration of a row of lit memorial candles in front of the Lekki toll gate at night"
+        eager
+      />
+    </div>
+
     <div class="page-container-inner grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
       <div>
         <h1
