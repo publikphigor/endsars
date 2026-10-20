@@ -1,15 +1,19 @@
 <script setup lang="ts">
+// Lekki memorial share image for 20 October 2026. To go back, use "/og-image.jpg?v=2" and the decade alt text.
+const shareImage = "https://endsars.online/og-image-lekki.jpg?v=1";
+const shareImageAlt = "Six years since Lekki. 20 October 2020: we remember the people killed at the Lekki toll gate. A linocut of lit candles in front of the toll gate.";
+
 useSeoMeta({
   title: "A decade of decline: Nigeria in numbers",
   description: "How Nigeria has been governed since 2010: the naira, prices, debt, poverty, power, health, emigration, violence and corruption. Every number is sourced.",
   ogTitle: "A decade of decline: Nigeria in numbers",
   ogDescription: "Since 2010 the naira has collapsed, prices have soared and killings have spread. 15,878 Nigerians were killed in 2025. 63% are poor. Every number is sourced.",
-  ogImage: "https://endsars.online/og-image.jpg?v=2",
-  ogImageSecureUrl: "https://endsars.online/og-image.jpg?v=2",
+  ogImage: shareImage,
+  ogImageSecureUrl: shareImage,
   ogImageWidth: 1200,
   ogImageHeight: 630,
   ogImageType: "image/jpeg",
-  ogImageAlt: "A decade of decline: how Nigeria has been governed since 2010, in sourced numbers. ₦196 to ₦1,331 per dollar, 15,878 killed in 2025, 63% below the poverty line.",
+  ogImageAlt: shareImageAlt,
   ogType: "website",
   ogUrl: "https://endsars.online/",
   ogSiteName: "endsars.online",
@@ -17,8 +21,8 @@ useSeoMeta({
   twitterCard: "summary_large_image",
   twitterTitle: "A decade of decline: Nigeria in numbers",
   twitterDescription: "Since 2010 the naira has collapsed, prices have soared and killings have spread. 15,878 Nigerians were killed in 2025. 63% are poor. Every number is sourced.",
-  twitterImage: "https://endsars.online/og-image.jpg?v=2",
-  twitterImageAlt: "A decade of decline: how Nigeria has been governed since 2010, in sourced numbers. ₦196 to ₦1,331 per dollar, 15,878 killed in 2025, 63% below the poverty line.",
+  twitterImage: shareImage,
+  twitterImageAlt: shareImageAlt,
   robots: "index, follow, max-image-preview:large",
 });
 
@@ -39,7 +43,7 @@ useHead({
           description:
             "What happened to Nigeria after the #EndSARS protests: the naira, prices, debt, poverty, power, health, emigration, violence and corruption, with every number sourced.",
           url: "https://endsars.online",
-          image: "https://endsars.online/og-image.jpg?v=2",
+          image: shareImage,
           datePublished: "2024-10-20",
           dateModified: "2026-09-18",
           publisher: {
